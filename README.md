@@ -1,228 +1,82 @@
-<div align="center">
-
-# Mohammad Ibrahim Nasir
-
-### AI for Software Engineering Researcher
-
-**Multi-Agent Systems · AI4SE · CI/CD · Software Engineering**
-
-<br>
-
-<a href="https://github.com/MIbrahim-17">
-<img src="https://img.shields.io/badge/GitHub-MIbrahim--17-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://ibrahim.codes">
-<img src="https://img.shields.io/badge/Website-ibrahim.codes-181717?style=for-the-badge&logo=googlechrome" />
-</a>
-<a href="https://www.linkedin.com/in/mohammad-ibrahim-nasir-b3600a310/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:17.ibrahimnasir@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" />
-</a>
-
-</div>
-
----
-
-## About Me
-
-I'm a **Computer Science student at Lahore University of Management Sciences (LUMS)** and an **AI for Software Engineering researcher**.
-
-My work focuses on applying **AI, LLMs, and autonomous agents to software engineering**, particularly in development, testing, CI/CD, and software maintenance.
-
-My research interests sit at the intersection of:
-
-**Artificial Intelligence × Software Engineering × Developer Tools**
-
-```text
-                    AI for Software Engineering
-                              |
-             +----------------+----------------+
-             |                |                |
-       Multi-Agent         CI/CD            Software
-         Systems          Pipelines        Engineering
-             |                |                |
-       LLM Agents        Build Systems     Testing
-       Agentic SE        Failure Analysis  Automation
-       Agent Teams       Prediction        Developer Tools
-```
-
----
-
-## Research Interests
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Multi-Agent Systems
-
-LLM-based agents for complex software engineering workflows, including agent collaboration, task decomposition, and autonomous execution.
-
-</td>
-
-<td width="50%" valign="top">
-
-### AI for Software Engineering
-
-Applying machine learning and large language models to software development, testing, maintenance, and developer workflows.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### Intelligent CI/CD
-
-AI-assisted continuous integration and deployment, build failure prediction, diagnosis, and automated decision-making.
-
-</td>
-
-<td width="50%" valign="top">
-
-### Empirical Software Engineering
-
-Automated testing, software analytics, repository mining, developer studies, and empirical evaluation of AI techniques.
-
-</td>
-</tr>
-</table>
-
----
-
-## Research & Engineering Stack
-
-### Artificial Intelligence
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn" />
-</p>
-
-`LLMs` · `AI Agents` · `Machine Learning` · `Feature Engineering` · `Data Science`
-
-### Software Engineering
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,cpp,cs,c,bash,git" />
-</p>
-
-`Software Testing` · `Software Analytics` · `Repository Mining` · `CI/CD`
-
-### Cloud & Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,githubactions,linux" />
-</p>
-
-`Azure` · `Docker` · `Kubernetes` · `GitHub Actions` · `Cloud-Native Systems`
-
-### Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,dotnet,mongodb,postgresql" />
-</p>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=MIbrahim-17&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## Engineering Background
-
-Alongside my research, I have hands-on experience building and deploying production systems using **cloud infrastructure, microservices, CI/CD, containers, and full-stack technologies**.
-
-| Area      | Technologies                                     |
-| --------- | ------------------------------------------------ |
-| Cloud     | Azure, Azure Functions, AKS, ACR, Azure Storage  |
-| DevOps    | Docker, Kubernetes, GitHub Actions, Linux        |
-| Backend   | Python, Node.js, .NET, REST APIs, Microservices  |
-| Frontend  | React, Next.js, TypeScript, Tailwind CSS         |
-| Databases | SQL Server, MongoDB, Azure Cosmos DB, Firestore  |
-| Systems   | C, C++, Bash, TCP Sockets, WebSockets            |
-| ML        | Scikit-Learn, Pandas, Feature Engineering, SMOTE |
-
----
-
-## Education
-
-### Lahore University of Management Sciences
-
-**BSc Computer Science · 2023–2027**
-
-**Dean's Honor List — AY 2023–24 & AY 2024–25**
-
-Relevant coursework:
-
-`AI & Machine Learning` · `Software Engineering` · `Algorithms` · `Operating Systems` · `Data Science` · `Cloud Development` · `Network Security`
-
----
-
-## Certifications
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
+  <img src="./assets/hero.svg" alt="Mohammad Ibrahim Nasir — AI for Software Engineering researcher at LUMS. Intelligent systems. Better software." width="100%" />
+</picture>
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Microsoft-AZ--104-0078D4?style=for-the-badge&logo=microsoftazure" />
-
-<img src="https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure" />
-
-<img src="https://img.shields.io/badge/Google-IT%20Support-4285F4?style=for-the-badge&logo=google" />
-
+  <a href="https://ibrahim.codes">Portfolio ↗</a> &nbsp; / &nbsp;
+  <a href="https://github.com/MIbrahim-17?tab=repositories">Repositories ↗</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/mohammad-ibrahim-nasir-b3600a310/">LinkedIn ↗</a> &nbsp; / &nbsp;
+  <a href="mailto:17.ibrahimnasir@gmail.com">Email ↗</a>
 </p>
 
+## Research, with an engineering mindset.
+
+I'm **Mohammad Ibrahim Nasir**, a Computer Science student at **LUMS** and an **AI for Software Engineering researcher**. I study how LLMs and autonomous agents can support software development, testing, maintenance, and CI/CD.
+
+Alongside research, I build and deploy systems with cloud infrastructure, containers, microservices, and full-stack technologies. My interests meet at **AI × software engineering × developer tools**.
+
+> How can intelligent systems help us engineer better software?
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/research-loop-mobile.svg" />
+  <img src="./assets/research-loop.svg" alt="My conceptual research loop: Question — understand the engineering problem. Agents — explore systems that work together. Evidence — measure, learn, and ask again. Then refine the question and repeat. The diagrams illustrate a process, not measured results." width="100%" />
+</picture>
+
+## 01 / Questions I work on
+
+| Research area | The question |
+| :-- | :-- |
+| **Multi-agent systems** | How can LLM agents collaborate, decompose tasks, and execute software engineering workflows? |
+| **AI for software engineering** | Where can AI support development, testing, maintenance, and developer tools? |
+| **Intelligent CI/CD** | How can we predict build failures, diagnose their causes, and improve pipeline decisions? |
+| **Empirical software engineering** | How can repository mining, software analytics, and empirical evaluation help us assess AI techniques? |
+
+## 02 / From experiments to systems
+
+| Work | Core tools |
+| :-- | :-- |
+| **Explore & evaluate** | Python · PyTorch · TensorFlow · Scikit-Learn · Pandas |
+| **Build applications** | TypeScript · React · Next.js · Node.js · .NET |
+| **Deploy & operate** | Azure · Docker · Kubernetes · GitHub Actions · Linux |
+
+<details>
+<summary><strong>The wider toolbox</strong> — languages, infrastructure, data, and systems</summary>
+
+- **Languages:** Python · TypeScript · JavaScript · C · C++ · C# · Bash
+- **AI & data:** LLMs · Feature Engineering · SMOTE
+- **Azure:** Functions · AKS · ACR · Storage · Cosmos DB
+- **Applications:** Tailwind CSS · REST APIs · Microservices
+- **Databases:** PostgreSQL · SQL Server · MongoDB · Firestore
+- **Systems:** TCP Sockets · WebSockets
+
+</details>
+
+## 03 / Learning & teaching
+
+**Lahore University of Management Sciences**  
+BSc Computer Science · **2023–2027**  
+Dean's Honor List · **AY 2023–24 & AY 2024–25**
+
+**Teaching Assistant · Digital Logic Circuits @ LUMS**  
+Boolean algebra, Karnaugh maps, finite-state machines, registers, flip-flops, and multiplexers.
+
+**Certifications**  
+Microsoft **AZ-104** & **AZ-900** · Google **IT Support**
+
+<details>
+<summary><strong>Coursework & current explorations</strong></summary>
+
+**Coursework:** AI & Machine Learning · Software Engineering · Algorithms · Operating Systems · Data Science · Cloud Development · Network Security.
+
+**Currently exploring:** multi-agent software engineering, LLM-based developer tools, AI-powered CI/CD, intelligent build systems, automated software testing, and software engineering analytics.
+
+</details>
+
 ---
 
-## Teaching
-
-**Teaching Assistant — Digital Logic Circuits @ LUMS**
-
-Teaching undergraduate students topics including:
-
-`Boolean Algebra` · `Karnaugh Maps` · `FSMs` · `Registers` · `Flip-Flops` · `Multiplexers`
-
----
-
-## Currently Exploring
-
-<div align="center">
-
-**Multi-Agent Software Engineering**
-
-**LLM-Based Developer Tools**
-
-**AI-Powered CI/CD**
-
-**Intelligent Build Systems**
-
-**Automated Software Testing**
-
-**Software Engineering Analytics**
-
-</div>
-
----
-
-<div align="center">
-
-<a href="https://ibrahim.codes">Website</a>
-  •   <a href="https://github.com/MIbrahim-17">GitHub</a>
-  •   <a href="https://www.linkedin.com/in/mohammad-ibrahim-nasir-b3600a310/">LinkedIn</a>
-  •   <a href="mailto:17.ibrahimnasir@gmail.com">Email</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=MIbrahim-17&style=flat-square" />
-
-<br><br>
-
-**Building intelligent systems for better software engineering.**
-
-</div>
+<p align="center">
+  <strong>Better questions. Better software.</strong><br />
+  <a href="https://ibrahim.codes">Explore my portfolio ↗</a> &nbsp; · &nbsp;
+  <a href="mailto:17.ibrahimnasir@gmail.com">Let's connect ↗</a>
+</p>
