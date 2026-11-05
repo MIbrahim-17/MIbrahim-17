@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
-  <img src="./assets/hero.svg" alt="Mohammad Ibrahim Nasir — AI for Software Engineering researcher at LUMS. Intelligent systems. Better software." width="100%" />
+  <img src="./assets/hero.svg" alt="Mohammad Ibrahim Nasir — developer with a focus on Cloud and DevOps, and an interest in research. I like building things and exploring ideas." width="100%" />
 </picture>
 
 <p align="center">
@@ -10,35 +10,30 @@
   <a href="mailto:17.ibrahimnasir@gmail.com">Email ↗</a>
 </p>
 
-## Research, with an engineering mindset.
+## I like building things. And figuring things out.
 
-I'm **Mohammad Ibrahim Nasir**, a Computer Science student at **LUMS** and an **AI for Software Engineering researcher**. I study how LLMs and autonomous agents can support software development, testing, maintenance, and CI/CD.
+I'm **Mohammad Ibrahim Nasir**, a Computer Science student at **LUMS**. I'm a developer with a particular interest in **Cloud and DevOps** — building applications, working with infrastructure, and getting systems deployed and running.
 
-Alongside research, I build and deploy systems with cloud infrastructure, containers, microservices, and full-stack technologies. My interests meet at **AI × software engineering × developer tools**.
-
-> How can intelligent systems help us engineer better software?
+I enjoy research too. My research work includes **agents and pipelines**, and I like exploring ideas through experiments as much as turning them into working software.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/research-loop-mobile.svg" />
   <img src="./assets/research-loop.svg" alt="My conceptual research loop: Question — understand the engineering problem. Agents — explore systems that work together. Evidence — measure, learn, and ask again. Then refine the question and repeat. The diagrams illustrate a process, not measured results." width="100%" />
 </picture>
 
-## 01 / Questions I work on
+## 01 / What interests me
 
-| Research area | The question |
-| :-- | :-- |
-| **Multi-agent systems** | How can LLM agents collaborate, decompose tasks, and execute software engineering workflows? |
-| **AI for software engineering** | Where can AI support development, testing, maintenance, and developer tools? |
-| **Intelligent CI/CD** | How can we predict build failures, diagnose their causes, and improve pipeline decisions? |
-| **Empirical software engineering** | How can repository mining, software analytics, and empirical evaluation help us assess AI techniques? |
+- **Building software:** turning ideas into applications, services, and useful tools.
+- **Cloud & DevOps:** infrastructure, containers, automation, and deployment workflows.
+- **Research:** exploring agents and pipelines, trying ideas, and learning from the results.
 
 ## 02 / From experiments to systems
 
 | Work | Core tools |
 | :-- | :-- |
-| **Explore & evaluate** | Python · PyTorch · TensorFlow · Scikit-Learn · Pandas |
-| **Build applications** | TypeScript · React · Next.js · Node.js · .NET |
-| **Deploy & operate** | Azure · Docker · Kubernetes · GitHub Actions · Linux |
+| **Cloud & DevOps** | Azure · Docker · Kubernetes · GitHub Actions · Linux |
+| **Development** | TypeScript · React · Next.js · Node.js · .NET |
+| **Research & experiments** | Python · PyTorch · TensorFlow · Scikit-Learn · Pandas |
 
 <details>
 <summary><strong>The wider toolbox</strong> — languages, infrastructure, data, and systems</summary>
@@ -69,14 +64,14 @@ Microsoft **AZ-104** & **AZ-900** · Google **IT Support**
 
 **Coursework:** AI & Machine Learning · Software Engineering · Algorithms · Operating Systems · Data Science · Cloud Development · Network Security.
 
-**Currently exploring:** multi-agent software engineering, LLM-based developer tools, AI-powered CI/CD, intelligent build systems, automated software testing, and software engineering analytics.
+**Currently exploring:** cloud infrastructure, DevOps workflows, agents, and pipelines.
 
 </details>
 
 ---
 
 <p align="center">
-  <strong>Better questions. Better software.</strong><br />
+  <strong>Build things. Explore ideas. Keep learning.</strong><br />
   <a href="https://ibrahim.codes">Explore my portfolio ↗</a> &nbsp; · &nbsp;
   <a href="mailto:17.ibrahimnasir@gmail.com">Let's connect ↗</a>
 </p>
