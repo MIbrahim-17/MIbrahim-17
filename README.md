@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://ibrahim.codes">Portfolio ↗</a> &nbsp; / &nbsp;
   <a href="https://github.com/MIbrahim-17?tab=repositories">Repositories ↗</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/mohammad-ibrahim-nasir-b3600a310/">LinkedIn ↗</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/mohammad-ibrahim17/">LinkedIn ↗</a> &nbsp; / &nbsp;
   <a href="mailto:17.ibrahimnasir@gmail.com">Email ↗</a>
 </p>
 
